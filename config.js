@@ -10,7 +10,7 @@ const CONFIG = {
         timezone: "America/Chicago"  // Illinois timezone
     },
 
-    numberOfCandles: 7,  // 👈 CHANGE THIS
+    numberOfCandles: 3,  // 👈 CHANGE THIS
 
     message: `
         <p>I want to take this special moment to thank you from the bottom of my heart for everything you do for me.</p>
@@ -48,4 +48,5 @@ const CONFIG = {
 };
 
 window.BIRTHDAY_CONFIG = CONFIG;
+
 

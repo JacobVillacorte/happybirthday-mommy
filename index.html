@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mommy! 🎂💝</title>
+    
+    <meta property="og:title" content="Happy Birthday Mommy! 🎂">
+    <meta property="og:description" content="A special birthday message from your apo in the Philippines">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="floating-elements"></div>
+
+    <div class="container">
+        <div class="birthday-header">
+            <h1 id="birthdayTitle">Happy Birthday Mommy! 🎉</h1>
+            <p class="subtitle">With love from the Philippines 🇵🇭</p>
+        </div>
+
+        <div id="countdownSection" class="countdown-section">
+            <h2 class="section-title">Time Until Your Special Day</h2>
+            <div class="countdown-timer">
+                <div class="countdown-item">
+                    <span id="days" class="countdown-number">00</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="hours" class="countdown-number">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="minutes" class="countdown-number">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="seconds" class="countdown-number">00</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cake-section">
+            <h2 class="section-title">Make a Wish & Blow Out the Candles! 🎂</h2>
+            <p class="instruction">Click on candles or blow into your microphone!</p>
+            
+            <div class="cake-container">
+                <div class="candles" id="candles"></div>
+                <div class="cake">
+                    <div class="cake-layer cake-top"></div>
+                    <div class="cake-layer cake-middle"></div>
+                    <div class="cake-layer cake-bottom"></div>
+                </div>
+            </div>
+            
+            <button id="micButton" class="cute-btn mic-btn">🎤 Use Microphone to Blow</button>
+            <p class="hint">Or just click each candle! 😊</p>
+        </div>
+
+        <div class="message-section hidden" id="messageSection">
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body"></div>
+                <div class="envelope-text">Click to Open 💌</div>
+            </div>
+            
+            <div class="birthday-card hidden" id="birthdayCard">
+                <div class="card-content">
+                    <h2 class="card-title">Dear Mommy,</h2>
+                    <div class="card-message" id="cardMessage"></div>
+                    <p class="card-signature">With all my love,<br>Your apo ❤️</p>
+                    <p class="card-location">From the Philippines 🇵🇭 to Illinois 🇺🇸</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="photo-section hidden" id="photoSection">
+            <h2 class="section-title">A Special Photo for You 📸</h2>
+            <div class="photo-frame">
+                <img id="photoImage" src="" alt="Mommy's Photo">
+            </div>
+        </div>
+
+        <div class="music-controls">
+            <button id="musicToggle" class="music-btn">🎵 Play Birthday Song</button>
+            <audio id="bgMusic" loop>
+                <source id="musicSource" type="audio/mpeg">
+            </audio>
+        </div>
+    </div>
+
+    <canvas id="confetti"></canvas>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
